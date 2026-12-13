@@ -1,0 +1,10 @@
+# only the shorts: everything else in this folder (game data, renders, builds, other items) stays local
+*
+!.gitignore
+!README.md
+!build.sh
+!tools/
+!tools/build.py
+!tools/skm.py
+!tools/registry.py
+!tools/Shorts.cs
